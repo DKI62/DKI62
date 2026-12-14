@@ -59,6 +59,15 @@ Backend-разработка на Python, архитектура програм�
       <p><a href="https://github.com/DKI62/AutoCRM-Showcase">View repository</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <p align="center"><a href="https://github.com/DKI62/WorkHub"><b>WorkHub</b></a></p>
+      <a href="https://github.com/DKI62/WorkHub"><img src="https://raw.githubusercontent.com/DKI62/WorkHub/main/docs/screenshots/admin-orders.png" width="340" alt="WorkHub order queue and selected order"></a>
+      <p>Web application for order management, task assignment, submission review and payout accounting.</p>
+      <p><sub>Python · FastAPI · SQLAlchemy · SQLite · Jinja2 · JavaScript</sub></p>
+      <p><a href="https://github.com/DKI62/WorkHub">View repository</a></p>
+    </td>
+  </tr>
 </table>
 
 <details>
@@ -68,6 +77,7 @@ Backend-разработка на Python, архитектура програм�
 
 - **[TG Radar](https://github.com/DKI62/tg-radar)** — настольное приложение для автоматизированного сбора, фильтрации и AI-анализа информации.
 - **[AutoCRM Showcase](https://github.com/DKI62/AutoCRM-Showcase)** — мобильная CRM для подбора и оценки автомобилей, управления задачами и напоминаниями.
+- **[WorkHub](https://github.com/DKI62/WorkHub)** — веб-приложение для управления заказами, распределения задач, проверки результатов, учёта начислений и выплат.
 
 </details>
 
